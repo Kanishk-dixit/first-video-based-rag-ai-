@@ -1,0 +1,34 @@
+{
+  "video_metadata": {
+    "filename": "Some creative commons videos- Copyright Free video.mp4",
+    "size_mb": 48.11,
+    "duration": 258.089796,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97
+  },
+  "audio_file": "Some creative commons videos- Copyright Free video.mp3",
+  "transcription": {
+    "language": "en",
+    "full_text": "Thank you to us all! community or in compliance with the community.",
+    "total_chunks": 2
+  },
+  "chunks": [
+    {
+      "id": 0,
+      "start_time": 120.0,
+      "end_time": 123.38,
+      "duration": 3.38,
+      "text": "Thank you to us all!"
+    },
+    {
+      "id": 1,
+      "start_time": 210.0,
+      "end_time": 221.48,
+      "duration": 11.48,
+      "text": "community or in compliance with the community."
+    }
+  ]
+}

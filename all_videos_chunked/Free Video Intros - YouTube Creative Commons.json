@@ -1,0 +1,104 @@
+{
+  "video_metadata": {
+    "filename": "Free Video Intros - YouTube Creative Commons.mp4",
+    "size_mb": 65.07,
+    "duration": 329.073197,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "audio_file": "Free Video Intros - YouTube Creative Commons.mp3",
+  "transcription": {
+    "language": "en",
+    "full_text": "you you you you you you you you you you you you",
+    "total_chunks": 12
+  },
+  "chunks": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 2.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "id": 1,
+      "start_time": 30.0,
+      "end_time": 32.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "id": 2,
+      "start_time": 60.0,
+      "end_time": 62.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "id": 3,
+      "start_time": 90.0,
+      "end_time": 92.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "id": 4,
+      "start_time": 120.0,
+      "end_time": 122.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "id": 5,
+      "start_time": 150.0,
+      "end_time": 152.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "id": 6,
+      "start_time": 180.0,
+      "end_time": 182.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "id": 7,
+      "start_time": 210.0,
+      "end_time": 212.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "id": 8,
+      "start_time": 240.0,
+      "end_time": 242.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "id": 9,
+      "start_time": 270.0,
+      "end_time": 272.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "id": 10,
+      "start_time": 300.0,
+      "end_time": 302.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "id": 11,
+      "start_time": 302.0,
+      "end_time": 304.0,
+      "duration": 2.0,
+      "text": "you"
+    }
+  ]
+}

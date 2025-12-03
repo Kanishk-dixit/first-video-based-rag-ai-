@@ -1,0 +1,195 @@
+{
+  "video_metadata": {
+    "filename": "Creative Commons Licenses Explanation.mp4",
+    "size_mb": 9.32,
+    "duration": 188.569252,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0
+  },
+  "audio_file": "Creative Commons Licenses Explanation.mp3",
+  "transcription": {
+    "language": "en",
+    "full_text": "If you are a YouTuber who create online video for your channel, you may realize that it is a time consuming job to find those royalty free resources for your video, such as free music and sound effects. Creative Common licenses, which is also called CC License, is a type of public copyright licenses that enable free distribution of copyrighted resources free of charge. Creative Common licenses usually have CC icon on the left side of the license tag. The CC licenses all grant some baseline rights which indicate what you can achieve. The attribution, BY, right means you can remix or reuse the resource in your work as long as you can give credit to the creator. The usual way to give credit is to provide some type of attribution in video or description by putting some back links to the creator's website. Since Creative Commons version 2.0, this right will be compulsory and all CC licenses will include this right. The Share Like, essay, right means you need to attach the same license to your video as the media creator attached to their work. Without this right, you can offer different licenses for your work from the resource. For example, you are using some music resources which are under CC by license. You want to share your re-nixed version, but you don't want your work to be used for commercial projects by others. So if there is no Share Like right attached in original resource, you can add the non-commercial condition to your work to change the license to CC by and C. The non-commercial right are the same as the CC by one accept that it cannot be used for commercial work. If you're planning to use some music to create video and publish it to YouTube channel to earn some income, you cannot use the resources under CC and C licenses. The no-derivative works, indeed, right means can you only share the resource in its original status. You cannot re-nix it or put it into your video. Similarly to the non-commercial right, if you are planning to monetize your video, you cannot use resources under the CC and D licenses. The combination of those rights will generate different type of creative Commons licenses. The top one is the most open license and the bottom one is the most strict one. The most open one is the Creative Commons Zero, CC Zero, license which is same as the public domain license. It will give you the maximum level of freedom to use those resources for your work. The most strict one in this list is the CC by and C and D license. You must give credit to the creator to use the resource in non-commercial projects and no remix or modification can be made on it. Thanks for watching. If you liked the video, please hit the like button or subscribe button for more interesting topics.",
+    "total_chunks": 25
+  },
+  "chunks": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 20.0,
+      "duration": 20.0,
+      "text": "If you are a YouTuber who create online video for your channel, you may realize that it is a time consuming job to find those royalty free resources for your video, such as free music and sound effects."
+    },
+    {
+      "id": 1,
+      "start_time": 21.0,
+      "end_time": 31.0,
+      "duration": 10.0,
+      "text": "Creative Common licenses, which is also called CC License, is a type of public copyright licenses that enable free distribution of copyrighted resources free of charge."
+    },
+    {
+      "id": 2,
+      "start_time": 32.0,
+      "end_time": 37.0,
+      "duration": 5.0,
+      "text": "Creative Common licenses usually have CC icon on the left side of the license tag."
+    },
+    {
+      "id": 3,
+      "start_time": 38.0,
+      "end_time": 43.0,
+      "duration": 5.0,
+      "text": "The CC licenses all grant some baseline rights which indicate what you can achieve."
+    },
+    {
+      "id": 4,
+      "start_time": 44.0,
+      "end_time": 51.0,
+      "duration": 7.0,
+      "text": "The attribution, BY, right means you can remix or reuse the resource in your work as long as you can give credit to the creator."
+    },
+    {
+      "id": 5,
+      "start_time": 52.0,
+      "end_time": 59.0,
+      "duration": 7.0,
+      "text": "The usual way to give credit is to provide some type of attribution in video or description by putting some back links to the creator's website."
+    },
+    {
+      "id": 6,
+      "start_time": 60.0,
+      "end_time": 67.0,
+      "duration": 7.0,
+      "text": "Since Creative Commons version 2.0, this right will be compulsory and all CC licenses will include this right."
+    },
+    {
+      "id": 7,
+      "start_time": 68.0,
+      "end_time": 76.0,
+      "duration": 8.0,
+      "text": "The Share Like, essay, right means you need to attach the same license to your video as the media creator attached to their work."
+    },
+    {
+      "id": 8,
+      "start_time": 77.0,
+      "end_time": 81.0,
+      "duration": 4.0,
+      "text": "Without this right, you can offer different licenses for your work from the resource."
+    },
+    {
+      "id": 9,
+      "start_time": 82.0,
+      "end_time": 86.0,
+      "duration": 4.0,
+      "text": "For example, you are using some music resources which are under CC by license."
+    },
+    {
+      "id": 10,
+      "start_time": 87.0,
+      "end_time": 92.0,
+      "duration": 5.0,
+      "text": "You want to share your re-nixed version, but you don't want your work to be used for commercial projects by others."
+    },
+    {
+      "id": 11,
+      "start_time": 93.0,
+      "end_time": 101.0,
+      "duration": 8.0,
+      "text": "So if there is no Share Like right attached in original resource, you can add the non-commercial condition to your work to change the license to CC by and C."
+    },
+    {
+      "id": 12,
+      "start_time": 103.0,
+      "end_time": 108.0,
+      "duration": 5.0,
+      "text": "The non-commercial right are the same as the CC by one accept that it cannot be used for commercial work."
+    },
+    {
+      "id": 13,
+      "start_time": 109.0,
+      "end_time": 118.0,
+      "duration": 9.0,
+      "text": "If you're planning to use some music to create video and publish it to YouTube channel to earn some income, you cannot use the resources under CC and C licenses."
+    },
+    {
+      "id": 14,
+      "start_time": 119.0,
+      "end_time": 125.0,
+      "duration": 6.0,
+      "text": "The no-derivative works, indeed, right means can you only share the resource in its original status."
+    },
+    {
+      "id": 15,
+      "start_time": 126.0,
+      "end_time": 129.0,
+      "duration": 3.0,
+      "text": "You cannot re-nix it or put it into your video."
+    },
+    {
+      "id": 16,
+      "start_time": 130.0,
+      "end_time": 137.0,
+      "duration": 7.0,
+      "text": "Similarly to the non-commercial right, if you are planning to monetize your video, you cannot use resources under the CC and D licenses."
+    },
+    {
+      "id": 17,
+      "start_time": 139.0,
+      "end_time": 144.0,
+      "duration": 5.0,
+      "text": "The combination of those rights will generate different type of creative Commons licenses."
+    },
+    {
+      "id": 18,
+      "start_time": 145.0,
+      "end_time": 149.0,
+      "duration": 4.0,
+      "text": "The top one is the most open license and the bottom one is the most strict one."
+    },
+    {
+      "id": 19,
+      "start_time": 150.0,
+      "end_time": 156.0,
+      "duration": 6.0,
+      "text": "The most open one is the Creative Commons Zero, CC Zero, license which is same as the public domain license."
+    },
+    {
+      "id": 20,
+      "start_time": 157.0,
+      "end_time": 161.0,
+      "duration": 4.0,
+      "text": "It will give you the maximum level of freedom to use those resources for your work."
+    },
+    {
+      "id": 21,
+      "start_time": 162.0,
+      "end_time": 166.0,
+      "duration": 4.0,
+      "text": "The most strict one in this list is the CC by and C and D license."
+    },
+    {
+      "id": 22,
+      "start_time": 167.0,
+      "end_time": 173.0,
+      "duration": 6.0,
+      "text": "You must give credit to the creator to use the resource in non-commercial projects and no remix or modification can be made on it."
+    },
+    {
+      "id": 23,
+      "start_time": 175.0,
+      "end_time": 177.0,
+      "duration": 2.0,
+      "text": "Thanks for watching."
+    },
+    {
+      "id": 24,
+      "start_time": 177.0,
+      "end_time": 183.0,
+      "duration": 6.0,
+      "text": "If you liked the video, please hit the like button or subscribe button for more interesting topics."
+    }
+  ]
+}

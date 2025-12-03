@@ -1,0 +1,16 @@
+{
+  "total_chunks": 618,
+  "total_videos": 18,
+  "total_duration_minutes": 2606.0927570666668,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "avg_text_length": 51.55825242718446,
+  "avg_chunk_duration": 3.6005177993527506,
+  "avg_chunks_per_video": 34.333333333333336,
+  "language_distribution": {
+    "hi": 363,
+    "en": 255
+  }
+}

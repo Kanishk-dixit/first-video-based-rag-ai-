@@ -1,0 +1,195 @@
+{
+  "video_metadata": {
+    "filename": "Using Creative Commons Content.mp4",
+    "size_mb": 5.86,
+    "duration": 121.904762,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97
+  },
+  "audio_file": "Using Creative Commons Content.mp3",
+  "transcription": {
+    "language": "en",
+    "full_text": "Let's say you created a YouTube video and you wanted to add some music, but because of licensing restrictions, you couldn't use just any song you wanted. That's where Creative Commons comes in. Creative Commons licenses add flexibility to the restrictions of traditional copyright. For instance, you can use any Creative Commons material for free. Creators choose these licenses for their images, music, films, and other types of content in order to share it with as many people as possible. Of course, there are still a few conditions you'll need to follow whenever you use Creative Commons material. Depending on what the creator wants, they may require you to give proper credit, or forbid you from using their work to make money. These conditions can be used in various combinations to make a license more flexible, or restrictive. To find the license terms of a work, look for a Creative Commons logo and a link. Then follow that link to see the specific terms. If you want to find some of this material for yourself, you can start by using the search engine of your choice, and looking for something like Creative Commons images or videos. Also, many media sites provide a Creative Commons search filter, such as YouTube, Flickr, Free Music, Archive, and many more. To legally use Creative Commons material, all you have to do is follow the terms of the license. You don't even need to ask the creator for permission. Keep in mind, however, that if you break the terms of the license, there could be legal repercussions. Whenever you need content for your next big project, you can gain access to a wealth of material. All thanks to Creative Commons.",
+    "total_chunks": 25
+  },
+  "chunks": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 5.92,
+      "duration": 5.92,
+      "text": "Let's say you created a YouTube video and you wanted to add some music, but because of"
+    },
+    {
+      "id": 1,
+      "start_time": 5.92,
+      "end_time": 11.12,
+      "duration": 5.2,
+      "text": "licensing restrictions, you couldn't use just any song you wanted."
+    },
+    {
+      "id": 2,
+      "start_time": 11.12,
+      "end_time": 14.28,
+      "duration": 3.16,
+      "text": "That's where Creative Commons comes in."
+    },
+    {
+      "id": 3,
+      "start_time": 14.28,
+      "end_time": 19.88,
+      "duration": 5.6,
+      "text": "Creative Commons licenses add flexibility to the restrictions of traditional copyright."
+    },
+    {
+      "id": 4,
+      "start_time": 19.88,
+      "end_time": 25.08,
+      "duration": 5.2,
+      "text": "For instance, you can use any Creative Commons material for free."
+    },
+    {
+      "id": 5,
+      "start_time": 25.08,
+      "end_time": 30.96,
+      "duration": 5.88,
+      "text": "Creators choose these licenses for their images, music, films, and other types of content"
+    },
+    {
+      "id": 6,
+      "start_time": 30.96,
+      "end_time": 34.44,
+      "duration": 3.48,
+      "text": "in order to share it with as many people as possible."
+    },
+    {
+      "id": 7,
+      "start_time": 34.44,
+      "end_time": 39.76,
+      "duration": 5.32,
+      "text": "Of course, there are still a few conditions you'll need to follow whenever you use Creative Commons"
+    },
+    {
+      "id": 8,
+      "start_time": 39.76,
+      "end_time": 41.2,
+      "duration": 1.44,
+      "text": "material."
+    },
+    {
+      "id": 9,
+      "start_time": 41.2,
+      "end_time": 45.0,
+      "duration": 3.8,
+      "text": "Depending on what the creator wants, they may require you to give proper credit,"
+    },
+    {
+      "id": 10,
+      "start_time": 45.0,
+      "end_time": 48.2,
+      "duration": 3.2,
+      "text": "or forbid you from using their work to make money."
+    },
+    {
+      "id": 11,
+      "start_time": 48.2,
+      "end_time": 54.88,
+      "duration": 6.68,
+      "text": "These conditions can be used in various combinations to make a license more flexible, or restrictive."
+    },
+    {
+      "id": 12,
+      "start_time": 54.88,
+      "end_time": 60.04,
+      "duration": 5.16,
+      "text": "To find the license terms of a work, look for a Creative Commons logo and a link."
+    },
+    {
+      "id": 13,
+      "start_time": 60.04,
+      "end_time": 64.68,
+      "duration": 4.64,
+      "text": "Then follow that link to see the specific terms."
+    },
+    {
+      "id": 14,
+      "start_time": 64.68,
+      "end_time": 69.28,
+      "duration": 4.6,
+      "text": "If you want to find some of this material for yourself, you can start by using the search"
+    },
+    {
+      "id": 15,
+      "start_time": 69.28,
+      "end_time": 74.88,
+      "duration": 5.6,
+      "text": "engine of your choice, and looking for something like Creative Commons images or videos."
+    },
+    {
+      "id": 16,
+      "start_time": 74.88,
+      "end_time": 81.32,
+      "duration": 6.44,
+      "text": "Also, many media sites provide a Creative Commons search filter, such as YouTube, Flickr,"
+    },
+    {
+      "id": 17,
+      "start_time": 81.36,
+      "end_time": 84.56,
+      "duration": 3.2,
+      "text": "Free Music, Archive, and many more."
+    },
+    {
+      "id": 18,
+      "start_time": 84.56,
+      "end_time": 89.6,
+      "duration": 5.04,
+      "text": "To legally use Creative Commons material, all you have to do is follow the terms of the"
+    },
+    {
+      "id": 19,
+      "start_time": 89.6,
+      "end_time": 90.6,
+      "duration": 1.0,
+      "text": "license."
+    },
+    {
+      "id": 20,
+      "start_time": 90.6,
+      "end_time": 94.16,
+      "duration": 3.56,
+      "text": "You don't even need to ask the creator for permission."
+    },
+    {
+      "id": 21,
+      "start_time": 94.16,
+      "end_time": 98.76,
+      "duration": 4.6,
+      "text": "Keep in mind, however, that if you break the terms of the license, there could be legal"
+    },
+    {
+      "id": 22,
+      "start_time": 98.76,
+      "end_time": 101.64,
+      "duration": 2.88,
+      "text": "repercussions."
+    },
+    {
+      "id": 23,
+      "start_time": 101.64,
+      "end_time": 107.36,
+      "duration": 5.72,
+      "text": "Whenever you need content for your next big project, you can gain access to a wealth of material."
+    },
+    {
+      "id": 24,
+      "start_time": 107.36,
+      "end_time": 120.48,
+      "duration": 13.12,
+      "text": "All thanks to Creative Commons."
+    }
+  ]
+}

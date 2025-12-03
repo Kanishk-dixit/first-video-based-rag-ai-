@@ -1,0 +1,41 @@
+{
+  "video_metadata": {
+    "filename": "copyright free videos ｜ no copyright video  creative commons YouTube free vedios.mp4",
+    "size_mb": 0.84,
+    "duration": 9.148662,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 360,
+    "height": 640,
+    "fps": 29.97
+  },
+  "audio_file": "copyright free videos ｜ no copyright video  creative commons YouTube free vedios.mp3",
+  "transcription": {
+    "language": "en",
+    "full_text": "I am in the zone where you can't stop me I'm getting a new preface, I put the bin Some move by the way, I, I",
+    "total_chunks": 3
+  },
+  "chunks": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 3.0,
+      "duration": 3.0,
+      "text": "I am in the zone where you can't stop me"
+    },
+    {
+      "id": 1,
+      "start_time": 3.0,
+      "end_time": 6.0,
+      "duration": 3.0,
+      "text": "I'm getting a new preface, I put the bin"
+    },
+    {
+      "id": 2,
+      "start_time": 6.0,
+      "end_time": 9.0,
+      "duration": 3.0,
+      "text": "Some move by the way, I, I"
+    }
+  ]
+}

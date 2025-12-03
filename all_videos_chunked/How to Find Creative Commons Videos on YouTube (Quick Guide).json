@@ -1,0 +1,97 @@
+{
+  "video_metadata": {
+    "filename": "How to Find Creative Commons Videos on YouTube (Quick Guide).mp4",
+    "size_mb": 10.05,
+    "duration": 59.048345,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 1280,
+    "height": 720,
+    "fps": 60.0
+  },
+  "audio_file": "How to Find Creative Commons Videos on YouTube (Quick Guide).mp3",
+  "transcription": {
+    "language": "en",
+    "full_text": "This quick tutorial will show you how to find creative commons videos on YouTube. Start by entering your desired search term into the YouTube search bar. Once the results populate, click on the filters button, located just below the search bar. In the drop-down menu, under the features section, select Creative Commons. This action will refine your search results to display only videos that are marked with a Creative Commons license. However, it's crucial to verify the license details of each video individually. Even if a video appears under the Creative Commons filter, it might be mislabeled or not genuinely under a Creative Commons license. To confirm, open the video and click on show more in the description to check for licensing information. If the license is not explicitly stated, it's advisable to assume the video is not under Creative Commons.",
+    "total_chunks": 11
+  },
+  "chunks": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 5.44,
+      "duration": 5.44,
+      "text": "This quick tutorial will show you how to find creative commons videos on YouTube."
+    },
+    {
+      "id": 1,
+      "start_time": 5.44,
+      "end_time": 9.52,
+      "duration": 4.08,
+      "text": "Start by entering your desired search term into the YouTube search bar."
+    },
+    {
+      "id": 2,
+      "start_time": 10.24,
+      "end_time": 13.76,
+      "duration": 3.52,
+      "text": "Once the results populate, click on the filters button,"
+    },
+    {
+      "id": 3,
+      "start_time": 13.76,
+      "end_time": 19.6,
+      "duration": 5.84,
+      "text": "located just below the search bar. In the drop-down menu, under the features section,"
+    },
+    {
+      "id": 4,
+      "start_time": 19.6,
+      "end_time": 25.28,
+      "duration": 5.68,
+      "text": "select Creative Commons. This action will refine your search results to display"
+    },
+    {
+      "id": 5,
+      "start_time": 25.28,
+      "end_time": 28.64,
+      "duration": 3.36,
+      "text": "only videos that are marked with a Creative Commons license."
+    },
+    {
+      "id": 6,
+      "start_time": 29.68,
+      "end_time": 35.04,
+      "duration": 5.36,
+      "text": "However, it's crucial to verify the license details of each video individually."
+    },
+    {
+      "id": 7,
+      "start_time": 35.76,
+      "end_time": 41.12,
+      "duration": 5.36,
+      "text": "Even if a video appears under the Creative Commons filter, it might be mislabeled or not"
+    },
+    {
+      "id": 8,
+      "start_time": 41.12,
+      "end_time": 48.16,
+      "duration": 7.04,
+      "text": "genuinely under a Creative Commons license. To confirm, open the video and click on show more in"
+    },
+    {
+      "id": 9,
+      "start_time": 48.16,
+      "end_time": 54.48,
+      "duration": 6.32,
+      "text": "the description to check for licensing information. If the license is not explicitly stated,"
+    },
+    {
+      "id": 10,
+      "start_time": 54.48,
+      "end_time": 58.88,
+      "duration": 4.4,
+      "text": "it's advisable to assume the video is not under Creative Commons."
+    }
+  ]
+}

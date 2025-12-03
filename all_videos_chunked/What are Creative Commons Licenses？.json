@@ -1,0 +1,160 @@
+{
+  "video_metadata": {
+    "filename": "What are Creative Commons Licenses？.mp4",
+    "size_mb": 4.71,
+    "duration": 117.098231,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 1280,
+    "height": 720,
+    "fps": 25.0
+  },
+  "audio_file": "What are Creative Commons Licenses？.mp3",
+  "transcription": {
+    "language": "en",
+    "full_text": "This video will introduce you to creative commons licenses which may copyright easier to understand. Let's say you create something. This thing could be creative, like a picture of your cat or scholarly, like an essay about cats. Because you are the creator of this picture or essay, copyright allows you to decide what people can do with your creation. When you are the copyright holder, people have to ask you for permission before putting your cap picture into a PowerPoint, or adapting your cat essay into a movie. Getting permission can be time consuming and complicated for both the creator and the user. This is where creative commons can help. Creative commons exists to make permissions explicit and straightforward. Creative commons licenses use icons and simple language, so that creators can make their intentions clear, and users can be certain that their use of a work is legal. These different licenses help people understand if and how they can use, share or build on a work. This icon means that only non-commercial uses are permitted, so no one can profit using your picture. This icon means that no one can make changes to the original work, such as photoshopping a dog into your cap picture. This icon means that someone can change your work, but their version must be shared under the same licenses yours. All creative commons licenses give credit to the original creator, preserving your reputation as a creative genius while the world engages with your work. Licenses can be attached to most things, including blog posts, images, artworks, journal articles, and more. To learn more about creative commons licenses, visit the Creative Commons website, or check out some of the other videos in our series. Thank you.",
+    "total_chunks": 20
+  },
+  "chunks": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 6.0,
+      "duration": 6.0,
+      "text": "This video will introduce you to creative commons licenses which may copyright easier to understand."
+    },
+    {
+      "id": 1,
+      "start_time": 7.0,
+      "end_time": 9.0,
+      "duration": 2.0,
+      "text": "Let's say you create something."
+    },
+    {
+      "id": 2,
+      "start_time": 9.0,
+      "end_time": 15.0,
+      "duration": 6.0,
+      "text": "This thing could be creative, like a picture of your cat or scholarly, like an essay about cats."
+    },
+    {
+      "id": 3,
+      "start_time": 16.0,
+      "end_time": 22.0,
+      "duration": 6.0,
+      "text": "Because you are the creator of this picture or essay, copyright allows you to decide what people can do with your creation."
+    },
+    {
+      "id": 4,
+      "start_time": 23.0,
+      "end_time": 29.0,
+      "duration": 6.0,
+      "text": "When you are the copyright holder, people have to ask you for permission before putting your cap picture into a PowerPoint,"
+    },
+    {
+      "id": 5,
+      "start_time": 29.0,
+      "end_time": 32.0,
+      "duration": 3.0,
+      "text": "or adapting your cat essay into a movie."
+    },
+    {
+      "id": 6,
+      "start_time": 33.0,
+      "end_time": 38.0,
+      "duration": 5.0,
+      "text": "Getting permission can be time consuming and complicated for both the creator and the user."
+    },
+    {
+      "id": 7,
+      "start_time": 38.0,
+      "end_time": 41.0,
+      "duration": 3.0,
+      "text": "This is where creative commons can help."
+    },
+    {
+      "id": 8,
+      "start_time": 41.0,
+      "end_time": 46.0,
+      "duration": 5.0,
+      "text": "Creative commons exists to make permissions explicit and straightforward."
+    },
+    {
+      "id": 9,
+      "start_time": 47.0,
+      "end_time": 52.0,
+      "duration": 5.0,
+      "text": "Creative commons licenses use icons and simple language, so that creators can make their intentions clear,"
+    },
+    {
+      "id": 10,
+      "start_time": 52.0,
+      "end_time": 56.0,
+      "duration": 4.0,
+      "text": "and users can be certain that their use of a work is legal."
+    },
+    {
+      "id": 11,
+      "start_time": 57.0,
+      "end_time": 64.0,
+      "duration": 7.0,
+      "text": "These different licenses help people understand if and how they can use, share or build on a work."
+    },
+    {
+      "id": 12,
+      "start_time": 64.0,
+      "end_time": 71.0,
+      "duration": 7.0,
+      "text": "This icon means that only non-commercial uses are permitted, so no one can profit using your picture."
+    },
+    {
+      "id": 13,
+      "start_time": 71.0,
+      "end_time": 78.0,
+      "duration": 7.0,
+      "text": "This icon means that no one can make changes to the original work, such as photoshopping a dog into your cap picture."
+    },
+    {
+      "id": 14,
+      "start_time": 78.0,
+      "end_time": 85.0,
+      "duration": 7.0,
+      "text": "This icon means that someone can change your work, but their version must be shared under the same licenses yours."
+    },
+    {
+      "id": 15,
+      "start_time": 85.0,
+      "end_time": 89.0,
+      "duration": 4.0,
+      "text": "All creative commons licenses give credit to the original creator,"
+    },
+    {
+      "id": 16,
+      "start_time": 89.0,
+      "end_time": 94.0,
+      "duration": 5.0,
+      "text": "preserving your reputation as a creative genius while the world engages with your work."
+    },
+    {
+      "id": 17,
+      "start_time": 94.0,
+      "end_time": 102.0,
+      "duration": 8.0,
+      "text": "Licenses can be attached to most things, including blog posts, images, artworks, journal articles, and more."
+    },
+    {
+      "id": 18,
+      "start_time": 102.0,
+      "end_time": 110.0,
+      "duration": 8.0,
+      "text": "To learn more about creative commons licenses, visit the Creative Commons website, or check out some of the other videos in our series."
+    },
+    {
+      "id": 19,
+      "start_time": 115.0,
+      "end_time": 117.0,
+      "duration": 2.0,
+      "text": "Thank you."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "video_metadata": {
+    "filename": "no copyright video ｜ free copy right vedio ｜ creative commons YouTube free vedios.mp4",
+    "size_mb": 0.35,
+    "duration": 11.215238,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 360,
+    "height": 640,
+    "fps": 25.0
+  },
+  "audio_file": "no copyright video ｜ free copy right vedio ｜ creative commons YouTube free vedios.mp3",
+  "transcription": {
+    "language": "en",
+    "full_text": "Could you find a way to let me down slowly? Little sympathy I hope you can show me If you wanna go then I'll be so lonely If you'll leave a...",
+    "total_chunks": 4
+  },
+  "chunks": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 4.0,
+      "duration": 4.0,
+      "text": "Could you find a way to let me down slowly?"
+    },
+    {
+      "id": 1,
+      "start_time": 4.0,
+      "end_time": 7.0,
+      "duration": 3.0,
+      "text": "Little sympathy I hope you can show me"
+    },
+    {
+      "id": 2,
+      "start_time": 7.0,
+      "end_time": 10.0,
+      "duration": 3.0,
+      "text": "If you wanna go then I'll be so lonely"
+    },
+    {
+      "id": 3,
+      "start_time": 10.0,
+      "end_time": 12.0,
+      "duration": 2.0,
+      "text": "If you'll leave a..."
+    }
+  ]
+}

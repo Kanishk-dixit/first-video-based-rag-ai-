@@ -1,0 +1,433 @@
+{
+  "video_metadata": {
+    "filename": "How To FIND And USE Creative Commons Videos On YouTube (without copyright claims).mp4",
+    "size_mb": 60.9,
+    "duration": 350.783855,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0
+  },
+  "audio_file": "How To FIND And USE Creative Commons Videos On YouTube (without copyright claims).mp3",
+  "transcription": {
+    "language": "en",
+    "full_text": "Did you know you can use other people's videos to create your own video without getting a copyright strike or copyright claim? This is possible with Creative Commons videos. Today you'll learn what Creative Commons videos are, how to find them and how to use them in your videos so you don't get a copyright strike. Hello my name is Herman Drust. If you want to grow your audience on YouTube and generate traffic leads and sales on autopilot, hit the subscribe button and click the bell notification icon so be notified whenever I upload new videos. What are Creative Commons videos? According to YouTube, Creative Commons licenses provide a standard way for content creators to grant someone else permission to use their work. YouTube allows users to market their videos with Creative Commons CC by license. If you've marked your video with a CC by license, you retain your copyright and other users get to reuse your work, subject to the terms of the license. By marking your original video with Creative Commons license, you're granting the entire YouTube community the right to reuse and edit that video. So basically you can edit and reuse a Creative Commons video in your own video. You might ask the question, how can you use a Creative Commons video without getting a copyright strike? If you use the CC by license, you'll free to copy and redistribute the material in any medium or format. You can remakes, transform and build upon material for any purpose, even commercially. And it says the license saw, that means the person that has created the Creative Commons video, cannot revoke these freedoms as long as you follow the license term. And it terms mean you must give attribution. This means you must give appropriate credit, provide a link to the license, and indicate of any changes we're made. Here's a good example of the kind of attribution you want to add to the description of your video. You also want to make sure that the content in your video adds value, unique and relevant. You don't want to just upload the entire Creative Commons video. You want to add your own commentary on narrative to the video, so I won't be flagged by YouTube for duplicate content or reuse content. If you want to learn more about reuse content, pick the link in the card. You'll see your answers to frequent ask questions about reused or duplicate content. Here's how to find Creative Commons videos on YouTube. The anti-main topic in YouTube search bar, so I'm going to enter big waves, click the search icon, click filter, click Creative Commons. Now, as you listed all the creative Commons videos for the term big waves. I'm going to select this video biggest waves ever served in history. If I click show more, then I can see the license. It is Creative Commons attribution license reuse allowed. Notice he's also using Creative Commons music. Here's an important thing to keep in mind. Sometimes a personal download a copyrighted video, then change the video to a Creative Commons video to use it for commercial purposes. Therefore, make sure you identify the original copyright holder of Creative Commons video before you use it in your video and give attribution to them in the description of your video. Another way to find Creative Commons videos, images or music is to go to altsearch.creativecomments.org. I'm going to enter big waves. Make sure you have a box of checked useful commercial purposes, modify a depth or build upon. I'm going to select YouTube and notice in the search bar I've got the topic big waves, comma Creative Commons. If you want to quickly find Creative Commons videos for a particular topic, replace big waves with your own topic. At a comma after it, then put Creative Commons. So you can see I've got the same Creative Commons video as listed here as I searched before in YouTube. If you want to search for Creative Commons images, use the news search bar, click here. Just enter your topic in there, get the search icon, and I've got cats here. Got the image attribution right under the image. DSCF 3306 by RALS is licensed on the CC by two. Click on info then you can see the title, the creator, the license, source and images. Here are three ways to use Creative Commons videos in your own videos. Number one, you can save time by using other people's videos. Instead of wasting time recording and editing your own videos, one, I use other people's videos to get across your message. Just make sure you give attribution to the original creator in the description of your video. Number two, spice up your videos with Berawall footage. Need a quick video clip of a dog jumping for your dog training video. Just enter dog jumping, comma Creative Commons, in the YouTube search bar to find a Creative Commons video of a dog jumping. Number three, make money. You can send it grab some CC video footage to create a review video of an affiliate product. At the end of the video, tell viewers to click the affiliate link in the description below your video so you get a commission for selling a product. Let me ask you a question. Have you ever used Creative Commons video clips in your own videos? Post your answer in the comments below. There's one big thing you need to know about when using Creative Commons videos. You must not use duplicate or reuse content. Watch my next video to learn how to avoid duplicate or reuse content. You'll also learn about the best practices so you don't get a copyright strike. Thanks for watching and we'll see you in the next video.",
+    "total_chunks": 59
+  },
+  "chunks": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 6.0,
+      "duration": 6.0,
+      "text": "Did you know you can use other people's videos to create your own video without getting a copyright strike or copyright claim?"
+    },
+    {
+      "id": 1,
+      "start_time": 6.0,
+      "end_time": 8.24,
+      "duration": 2.24,
+      "text": "This is possible with Creative Commons videos."
+    },
+    {
+      "id": 2,
+      "start_time": 8.24,
+      "end_time": 15.04,
+      "duration": 6.8,
+      "text": "Today you'll learn what Creative Commons videos are, how to find them and how to use them in your videos so you don't get a copyright strike."
+    },
+    {
+      "id": 3,
+      "start_time": 15.04,
+      "end_time": 21.76,
+      "duration": 6.72,
+      "text": "Hello my name is Herman Drust. If you want to grow your audience on YouTube and generate traffic leads and sales on autopilot,"
+    },
+    {
+      "id": 4,
+      "start_time": 21.76,
+      "end_time": 28.0,
+      "duration": 6.24,
+      "text": "hit the subscribe button and click the bell notification icon so be notified whenever I upload new videos."
+    },
+    {
+      "id": 5,
+      "start_time": 28.08,
+      "end_time": 32.56,
+      "duration": 4.48,
+      "text": "What are Creative Commons videos? According to YouTube, Creative Commons licenses"
+    },
+    {
+      "id": 6,
+      "start_time": 32.56,
+      "end_time": 37.52,
+      "duration": 4.96,
+      "text": "provide a standard way for content creators to grant someone else permission to use their work."
+    },
+    {
+      "id": 7,
+      "start_time": 37.52,
+      "end_time": 43.12,
+      "duration": 5.6,
+      "text": "YouTube allows users to market their videos with Creative Commons CC by license."
+    },
+    {
+      "id": 8,
+      "start_time": 43.12,
+      "end_time": 49.84,
+      "duration": 6.72,
+      "text": "If you've marked your video with a CC by license, you retain your copyright and other users get to reuse your work,"
+    },
+    {
+      "id": 9,
+      "start_time": 49.84,
+      "end_time": 55.28,
+      "duration": 5.44,
+      "text": "subject to the terms of the license. By marking your original video with Creative Commons license,"
+    },
+    {
+      "id": 10,
+      "start_time": 55.36,
+      "end_time": 60.24,
+      "duration": 4.88,
+      "text": "you're granting the entire YouTube community the right to reuse and edit that video."
+    },
+    {
+      "id": 11,
+      "start_time": 60.24,
+      "end_time": 64.64,
+      "duration": 4.4,
+      "text": "So basically you can edit and reuse a Creative Commons video in your own video."
+    },
+    {
+      "id": 12,
+      "start_time": 67.2,
+      "end_time": 72.32,
+      "duration": 5.12,
+      "text": "You might ask the question, how can you use a Creative Commons video without getting a copyright strike?"
+    },
+    {
+      "id": 13,
+      "start_time": 72.32,
+      "end_time": 78.8,
+      "duration": 6.48,
+      "text": "If you use the CC by license, you'll free to copy and redistribute the material in any medium or format."
+    },
+    {
+      "id": 14,
+      "start_time": 78.8,
+      "end_time": 84.48,
+      "duration": 5.68,
+      "text": "You can remakes, transform and build upon material for any purpose, even commercially."
+    },
+    {
+      "id": 15,
+      "start_time": 84.56,
+      "end_time": 89.36,
+      "duration": 4.8,
+      "text": "And it says the license saw, that means the person that has created the Creative Commons video,"
+    },
+    {
+      "id": 16,
+      "start_time": 89.36,
+      "end_time": 94.32,
+      "duration": 4.96,
+      "text": "cannot revoke these freedoms as long as you follow the license term. And it terms mean you must give"
+    },
+    {
+      "id": 17,
+      "start_time": 94.32,
+      "end_time": 100.0,
+      "duration": 5.68,
+      "text": "attribution. This means you must give appropriate credit, provide a link to the license,"
+    },
+    {
+      "id": 18,
+      "start_time": 100.0,
+      "end_time": 105.92,
+      "duration": 5.92,
+      "text": "and indicate of any changes we're made. Here's a good example of the kind of attribution you want to"
+    },
+    {
+      "id": 19,
+      "start_time": 105.92,
+      "end_time": 112.08,
+      "duration": 6.16,
+      "text": "add to the description of your video. You also want to make sure that the content in your video"
+    },
+    {
+      "id": 20,
+      "start_time": 112.16,
+      "end_time": 117.28,
+      "duration": 5.12,
+      "text": "adds value, unique and relevant. You don't want to just upload the entire Creative Commons video."
+    },
+    {
+      "id": 21,
+      "start_time": 117.28,
+      "end_time": 121.68,
+      "duration": 4.4,
+      "text": "You want to add your own commentary on narrative to the video, so I won't be flagged by YouTube"
+    },
+    {
+      "id": 22,
+      "start_time": 121.68,
+      "end_time": 126.4,
+      "duration": 4.72,
+      "text": "for duplicate content or reuse content. If you want to learn more about reuse content,"
+    },
+    {
+      "id": 23,
+      "start_time": 126.4,
+      "end_time": 130.56,
+      "duration": 4.16,
+      "text": "pick the link in the card. You'll see your answers to frequent ask questions about reused or"
+    },
+    {
+      "id": 24,
+      "start_time": 130.56,
+      "end_time": 137.92,
+      "duration": 7.36,
+      "text": "duplicate content. Here's how to find Creative Commons videos on YouTube."
+    },
+    {
+      "id": 25,
+      "start_time": 138.0,
+      "end_time": 141.92,
+      "duration": 3.92,
+      "text": "The anti-main topic in YouTube search bar, so I'm going to enter big waves,"
+    },
+    {
+      "id": 26,
+      "start_time": 141.92,
+      "end_time": 149.44,
+      "duration": 7.52,
+      "text": "click the search icon, click filter, click Creative Commons. Now, as you listed all the creative"
+    },
+    {
+      "id": 27,
+      "start_time": 149.44,
+      "end_time": 154.4,
+      "duration": 4.96,
+      "text": "Commons videos for the term big waves. I'm going to select this video biggest waves"
+    },
+    {
+      "id": 28,
+      "start_time": 154.4,
+      "end_time": 165.92,
+      "duration": 11.52,
+      "text": "ever served in history. If I click show more, then I can see the license. It is Creative Commons"
+    },
+    {
+      "id": 29,
+      "start_time": 165.92,
+      "end_time": 172.08,
+      "duration": 6.16,
+      "text": "attribution license reuse allowed. Notice he's also using Creative Commons music. Here's an"
+    },
+    {
+      "id": 30,
+      "start_time": 172.08,
+      "end_time": 176.56,
+      "duration": 4.48,
+      "text": "important thing to keep in mind. Sometimes a personal download a copyrighted video,"
+    },
+    {
+      "id": 31,
+      "start_time": 176.56,
+      "end_time": 181.76,
+      "duration": 5.2,
+      "text": "then change the video to a Creative Commons video to use it for commercial purposes. Therefore,"
+    },
+    {
+      "id": 32,
+      "start_time": 181.76,
+      "end_time": 186.96,
+      "duration": 5.2,
+      "text": "make sure you identify the original copyright holder of Creative Commons video before you use it in"
+    },
+    {
+      "id": 33,
+      "start_time": 186.96,
+      "end_time": 190.8,
+      "duration": 3.84,
+      "text": "your video and give attribution to them in the description of your video."
+    },
+    {
+      "id": 34,
+      "start_time": 191.2,
+      "end_time": 201.2,
+      "duration": 10.0,
+      "text": "Another way to find Creative Commons videos, images or music is to go to altsearch.creativecomments.org."
+    },
+    {
+      "id": 35,
+      "start_time": 201.2,
+      "end_time": 206.32,
+      "duration": 5.12,
+      "text": "I'm going to enter big waves. Make sure you have a box of checked useful commercial purposes,"
+    },
+    {
+      "id": 36,
+      "start_time": 206.32,
+      "end_time": 212.0,
+      "duration": 5.68,
+      "text": "modify a depth or build upon. I'm going to select YouTube and notice in the search bar"
+    },
+    {
+      "id": 37,
+      "start_time": 212.0,
+      "end_time": 217.28,
+      "duration": 5.28,
+      "text": "I've got the topic big waves, comma Creative Commons. If you want to quickly find Creative Commons"
+    },
+    {
+      "id": 38,
+      "start_time": 217.28,
+      "end_time": 222.64,
+      "duration": 5.36,
+      "text": "videos for a particular topic, replace big waves with your own topic. At a comma after it,"
+    },
+    {
+      "id": 39,
+      "start_time": 222.64,
+      "end_time": 227.04,
+      "duration": 4.4,
+      "text": "then put Creative Commons. So you can see I've got the same Creative Commons video as listed here"
+    },
+    {
+      "id": 40,
+      "start_time": 227.68,
+      "end_time": 235.12,
+      "duration": 7.44,
+      "text": "as I searched before in YouTube. If you want to search for Creative Commons images,"
+    },
+    {
+      "id": 41,
+      "start_time": 235.68,
+      "end_time": 242.0,
+      "duration": 6.32,
+      "text": "use the news search bar, click here. Just enter your topic in there, get the search icon,"
+    },
+    {
+      "id": 42,
+      "start_time": 242.64,
+      "end_time": 251.12,
+      "duration": 8.48,
+      "text": "and I've got cats here. Got the image attribution right under the image. DSCF 3306 by RALS"
+    },
+    {
+      "id": 43,
+      "start_time": 251.12,
+      "end_time": 256.08,
+      "duration": 4.96,
+      "text": "is licensed on the CC by two. Click on info then you can see the title, the creator,"
+    },
+    {
+      "id": 44,
+      "start_time": 256.08,
+      "end_time": 266.24,
+      "duration": 10.16,
+      "text": "the license, source and images. Here are three ways to use Creative Commons videos in your own videos."
+    },
+    {
+      "id": 45,
+      "start_time": 266.24,
+      "end_time": 270.88,
+      "duration": 4.64,
+      "text": "Number one, you can save time by using other people's videos. Instead of wasting time recording"
+    },
+    {
+      "id": 46,
+      "start_time": 271.2,
+      "end_time": 276.08,
+      "duration": 4.88,
+      "text": "and editing your own videos, one, I use other people's videos to get across your message. Just"
+    },
+    {
+      "id": 47,
+      "start_time": 276.08,
+      "end_time": 279.76,
+      "duration": 3.68,
+      "text": "make sure you give attribution to the original creator in the description of your video."
+    },
+    {
+      "id": 48,
+      "start_time": 283.36,
+      "end_time": 288.24,
+      "duration": 4.88,
+      "text": "Number two, spice up your videos with Berawall footage. Need a quick video clip of a dog"
+    },
+    {
+      "id": 49,
+      "start_time": 288.24,
+      "end_time": 293.28,
+      "duration": 5.04,
+      "text": "jumping for your dog training video. Just enter dog jumping, comma Creative Commons,"
+    },
+    {
+      "id": 50,
+      "start_time": 293.28,
+      "end_time": 297.6,
+      "duration": 4.32,
+      "text": "in the YouTube search bar to find a Creative Commons video of a dog jumping."
+    },
+    {
+      "id": 51,
+      "start_time": 301.52,
+      "end_time": 308.24,
+      "duration": 6.72,
+      "text": "Number three, make money. You can send it grab some CC video footage to create a review video"
+    },
+    {
+      "id": 52,
+      "start_time": 308.24,
+      "end_time": 312.24,
+      "duration": 4.0,
+      "text": "of an affiliate product. At the end of the video, tell viewers to click the affiliate link in the"
+    },
+    {
+      "id": 53,
+      "start_time": 312.24,
+      "end_time": 315.6,
+      "duration": 3.36,
+      "text": "description below your video so you get a commission for selling a product."
+    },
+    {
+      "id": 54,
+      "start_time": 319.28,
+      "end_time": 324.08,
+      "duration": 4.8,
+      "text": "Let me ask you a question. Have you ever used Creative Commons video clips in your own videos?"
+    },
+    {
+      "id": 55,
+      "start_time": 324.08,
+      "end_time": 327.76,
+      "duration": 3.68,
+      "text": "Post your answer in the comments below. There's one big thing you need to know about when using"
+    },
+    {
+      "id": 56,
+      "start_time": 327.76,
+      "end_time": 332.4,
+      "duration": 4.64,
+      "text": "Creative Commons videos. You must not use duplicate or reuse content. Watch my next video to learn"
+    },
+    {
+      "id": 57,
+      "start_time": 332.4,
+      "end_time": 336.88,
+      "duration": 4.48,
+      "text": "how to avoid duplicate or reuse content. You'll also learn about the best practices so you don't"
+    },
+    {
+      "id": 58,
+      "start_time": 336.88,
+      "end_time": 340.64,
+      "duration": 3.76,
+      "text": "get a copyright strike. Thanks for watching and we'll see you in the next video."
+    }
+  ]
+}

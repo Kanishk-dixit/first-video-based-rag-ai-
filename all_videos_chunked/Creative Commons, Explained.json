@@ -1,0 +1,440 @@
+{
+  "video_metadata": {
+    "filename": "Creative Commons, Explained.mp4",
+    "size_mb": 19.06,
+    "duration": 196.974875,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0
+  },
+  "audio_file": "Creative Commons, Explained.mp3",
+  "transcription": {
+    "language": "en",
+    "full_text": "Have you ever wondered how artists, educators and innovators create and collaborate in a world of contracts and copyright? I mean, all the images they use, all the documents they write, all the data have to belong to someone. How can they share? What did you think you could just use that picture you found on Google? You can, at least not usually. You see, every sentence you write, picture you post and data you didn't know is instantly an automatically copyright. Meaning it belongs to you and unless you write a contract, nobody else can use it until almost 100 years after you die. But I use that picture of Elon Musk earlier. How could I have done that? The creator still kicking around and I'm terrified of copyright. Luckily for me, the creator of that image, Donkey Hodie, decided to share his gift with the world and all he asked for was a name drunk. But how do you do it? If he's not careful in how he words how he shares it, any company can come along and claim it as a room, assuming that like most of us, Donkey Hodie can't afford lawyers. Fight them. That's where the creative comms comes in. The CC makes it super easy to ensure your work is shared legally and freely with the world before copyright expires. They write a variety of licenses that anybody can attach their work that dictate in both the languages of the law. And you know, people exactly how to reuse copyrighted work. Thanks to these licenses, authors can make clips available like this one. I don't feel like that's the right vibe. I think it got the vibe wrong. And this one. 1993, peace in the middle east. Shoot. And even this one. I was jealous of your eyewear. So I'm putting on my cinnamon toast crunch, sweet mask. I'm going to put on this fanny pack. These are socks. I can't see anything. Where's the fanny pack? I don't know. I don't know. I can't see anything. I look like the worst blues brother. With the artist consent, we can use these as long as we follow a few guidelines. Remember, copyright controls everything, not just our means. Over half the world's climate research is kept under copyright's lock and key. How is science supposed to save the world when we're working with less than half a toolbox? The Commons is fighting to fix that, but it's an expensive and unwieldy war on hundreds of fronts. They have to persuade and lobby so many corporations and individuals to adopt open access policies to pump that number up by even half a percent. The creative Commons is vital to the global media landscape and a key tool in education, science, technology and every other aspect of the world's economy. They're fighting tooth and nail to expand access to education and information and to protect that knowledge from being imprisoned by corrupt corporations claiming it as their own. The creative Commons is key to collaborating on the climate crisis and they need your help. So if you like Wikipedia, if you care about the climate, if you support Khan Academy, or even if you like the freaking vlog brothers, both creative commons, the legal engine they all use to share their work.",
+    "total_chunks": 60
+  },
+  "chunks": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 7.6,
+      "duration": 7.6,
+      "text": "Have you ever wondered how artists, educators and innovators create and collaborate in a world"
+    },
+    {
+      "id": 1,
+      "start_time": 7.6,
+      "end_time": 9.28,
+      "duration": 1.68,
+      "text": "of contracts and copyright?"
+    },
+    {
+      "id": 2,
+      "start_time": 9.28,
+      "end_time": 14.34,
+      "duration": 5.06,
+      "text": "I mean, all the images they use, all the documents they write, all the data have to belong"
+    },
+    {
+      "id": 3,
+      "start_time": 14.34,
+      "end_time": 15.62,
+      "duration": 1.28,
+      "text": "to someone."
+    },
+    {
+      "id": 4,
+      "start_time": 15.62,
+      "end_time": 17.16,
+      "duration": 1.54,
+      "text": "How can they share?"
+    },
+    {
+      "id": 5,
+      "start_time": 17.16,
+      "end_time": 21.0,
+      "duration": 3.84,
+      "text": "What did you think you could just use that picture you found on Google?"
+    },
+    {
+      "id": 6,
+      "start_time": 21.0,
+      "end_time": 22.72,
+      "duration": 1.72,
+      "text": "You can, at least not usually."
+    },
+    {
+      "id": 7,
+      "start_time": 22.72,
+      "end_time": 27.64,
+      "duration": 4.92,
+      "text": "You see, every sentence you write, picture you post and data you didn't know is instantly"
+    },
+    {
+      "id": 8,
+      "start_time": 27.64,
+      "end_time": 29.64,
+      "duration": 2.0,
+      "text": "an automatically copyright."
+    },
+    {
+      "id": 9,
+      "start_time": 29.64,
+      "end_time": 33.84,
+      "duration": 4.2,
+      "text": "Meaning it belongs to you and unless you write a contract, nobody else can use it until"
+    },
+    {
+      "id": 10,
+      "start_time": 33.84,
+      "end_time": 38.56,
+      "duration": 4.72,
+      "text": "almost 100 years after you die."
+    },
+    {
+      "id": 11,
+      "start_time": 38.56,
+      "end_time": 41.0,
+      "duration": 2.44,
+      "text": "But I use that picture of Elon Musk earlier."
+    },
+    {
+      "id": 12,
+      "start_time": 41.0,
+      "end_time": 42.2,
+      "duration": 1.2,
+      "text": "How could I have done that?"
+    },
+    {
+      "id": 13,
+      "start_time": 42.2,
+      "end_time": 45.76,
+      "duration": 3.56,
+      "text": "The creator still kicking around and I'm terrified of copyright."
+    },
+    {
+      "id": 14,
+      "start_time": 45.76,
+      "end_time": 50.36,
+      "duration": 4.6,
+      "text": "Luckily for me, the creator of that image, Donkey Hodie, decided to share his gift with"
+    },
+    {
+      "id": 15,
+      "start_time": 50.36,
+      "end_time": 54.48,
+      "duration": 4.12,
+      "text": "the world and all he asked for was a name drunk."
+    },
+    {
+      "id": 16,
+      "start_time": 54.48,
+      "end_time": 55.64,
+      "duration": 1.16,
+      "text": "But how do you do it?"
+    },
+    {
+      "id": 17,
+      "start_time": 55.64,
+      "end_time": 60.28,
+      "duration": 4.64,
+      "text": "If he's not careful in how he words how he shares it, any company can come along and"
+    },
+    {
+      "id": 18,
+      "start_time": 60.28,
+      "end_time": 64.64,
+      "duration": 4.36,
+      "text": "claim it as a room, assuming that like most of us, Donkey Hodie can't afford lawyers."
+    },
+    {
+      "id": 19,
+      "start_time": 64.64,
+      "end_time": 66.04,
+      "duration": 1.4,
+      "text": "Fight them."
+    },
+    {
+      "id": 20,
+      "start_time": 66.04,
+      "end_time": 67.68,
+      "duration": 1.64,
+      "text": "That's where the creative comms comes in."
+    },
+    {
+      "id": 21,
+      "start_time": 67.68,
+      "end_time": 73.24,
+      "duration": 5.56,
+      "text": "The CC makes it super easy to ensure your work is shared legally and freely with"
+    },
+    {
+      "id": 22,
+      "start_time": 73.24,
+      "end_time": 76.2,
+      "duration": 2.96,
+      "text": "the world before copyright expires."
+    },
+    {
+      "id": 23,
+      "start_time": 76.2,
+      "end_time": 80.76,
+      "duration": 4.56,
+      "text": "They write a variety of licenses that anybody can attach their work that dictate in both"
+    },
+    {
+      "id": 24,
+      "start_time": 80.76,
+      "end_time": 82.32,
+      "duration": 1.56,
+      "text": "the languages of the law."
+    },
+    {
+      "id": 25,
+      "start_time": 82.32,
+      "end_time": 86.96,
+      "duration": 4.64,
+      "text": "And you know, people exactly how to reuse copyrighted work."
+    },
+    {
+      "id": 26,
+      "start_time": 86.96,
+      "end_time": 91.16,
+      "duration": 4.2,
+      "text": "Thanks to these licenses, authors can make clips available like this one."
+    },
+    {
+      "id": 27,
+      "start_time": 91.16,
+      "end_time": 95.32,
+      "duration": 4.16,
+      "text": "I don't feel like that's the right vibe."
+    },
+    {
+      "id": 28,
+      "start_time": 95.32,
+      "end_time": 97.08,
+      "duration": 1.76,
+      "text": "I think it got the vibe wrong."
+    },
+    {
+      "id": 29,
+      "start_time": 97.08,
+      "end_time": 98.08,
+      "duration": 1.0,
+      "text": "And this one."
+    },
+    {
+      "id": 30,
+      "start_time": 98.08,
+      "end_time": 101.28,
+      "duration": 3.2,
+      "text": "1993, peace in the middle east."
+    },
+    {
+      "id": 31,
+      "start_time": 101.28,
+      "end_time": 102.28,
+      "duration": 1.0,
+      "text": "Shoot."
+    },
+    {
+      "id": 32,
+      "start_time": 102.28,
+      "end_time": 103.28,
+      "duration": 1.0,
+      "text": "And even this one."
+    },
+    {
+      "id": 33,
+      "start_time": 103.28,
+      "end_time": 104.28,
+      "duration": 1.0,
+      "text": "I was jealous of your eyewear."
+    },
+    {
+      "id": 34,
+      "start_time": 104.28,
+      "end_time": 106.96,
+      "duration": 2.68,
+      "text": "So I'm putting on my cinnamon toast crunch, sweet mask."
+    },
+    {
+      "id": 35,
+      "start_time": 106.96,
+      "end_time": 108.88,
+      "duration": 1.92,
+      "text": "I'm going to put on this fanny pack."
+    },
+    {
+      "id": 36,
+      "start_time": 108.88,
+      "end_time": 109.88,
+      "duration": 1.0,
+      "text": "These are socks."
+    },
+    {
+      "id": 37,
+      "start_time": 109.88,
+      "end_time": 110.88,
+      "duration": 1.0,
+      "text": "I can't see anything."
+    },
+    {
+      "id": 38,
+      "start_time": 111.88,
+      "end_time": 114.08,
+      "duration": 2.2,
+      "text": "Where's the fanny pack?"
+    },
+    {
+      "id": 39,
+      "start_time": 114.08,
+      "end_time": 115.08,
+      "duration": 1.0,
+      "text": "I don't know."
+    },
+    {
+      "id": 40,
+      "start_time": 115.08,
+      "end_time": 116.08,
+      "duration": 1.0,
+      "text": "I don't know."
+    },
+    {
+      "id": 41,
+      "start_time": 116.08,
+      "end_time": 117.08,
+      "duration": 1.0,
+      "text": "I can't see anything."
+    },
+    {
+      "id": 42,
+      "start_time": 117.08,
+      "end_time": 118.68,
+      "duration": 1.6,
+      "text": "I look like the worst blues brother."
+    },
+    {
+      "id": 43,
+      "start_time": 118.68,
+      "end_time": 122.68,
+      "duration": 4.0,
+      "text": "With the artist consent, we can use these as long as we follow a few guidelines."
+    },
+    {
+      "id": 44,
+      "start_time": 122.68,
+      "end_time": 127.28,
+      "duration": 4.6,
+      "text": "Remember, copyright controls everything, not just our means."
+    },
+    {
+      "id": 45,
+      "start_time": 127.28,
+      "end_time": 132.16,
+      "duration": 4.88,
+      "text": "Over half the world's climate research is kept under copyright's lock and key."
+    },
+    {
+      "id": 46,
+      "start_time": 132.16,
+      "end_time": 136.8,
+      "duration": 4.64,
+      "text": "How is science supposed to save the world when we're working with less than half a toolbox?"
+    },
+    {
+      "id": 47,
+      "start_time": 136.8,
+      "end_time": 142.08,
+      "duration": 5.28,
+      "text": "The Commons is fighting to fix that, but it's an expensive and unwieldy war on hundreds"
+    },
+    {
+      "id": 48,
+      "start_time": 142.08,
+      "end_time": 143.48,
+      "duration": 1.4,
+      "text": "of fronts."
+    },
+    {
+      "id": 49,
+      "start_time": 143.48,
+      "end_time": 149.92,
+      "duration": 6.44,
+      "text": "They have to persuade and lobby so many corporations and individuals to adopt open access"
+    },
+    {
+      "id": 50,
+      "start_time": 149.92,
+      "end_time": 153.96,
+      "duration": 4.04,
+      "text": "policies to pump that number up by even half a percent."
+    },
+    {
+      "id": 51,
+      "start_time": 153.96,
+      "end_time": 158.8,
+      "duration": 4.84,
+      "text": "The creative Commons is vital to the global media landscape and a key tool in education,"
+    },
+    {
+      "id": 52,
+      "start_time": 158.8,
+      "end_time": 162.8,
+      "duration": 4.0,
+      "text": "science, technology and every other aspect of the world's economy."
+    },
+    {
+      "id": 53,
+      "start_time": 162.8,
+      "end_time": 167.52,
+      "duration": 4.72,
+      "text": "They're fighting tooth and nail to expand access to education and information and to protect"
+    },
+    {
+      "id": 54,
+      "start_time": 167.52,
+      "end_time": 172.8,
+      "duration": 5.28,
+      "text": "that knowledge from being imprisoned by corrupt corporations claiming it as their own."
+    },
+    {
+      "id": 55,
+      "start_time": 172.8,
+      "end_time": 177.04,
+      "duration": 4.24,
+      "text": "The creative Commons is key to collaborating on the climate crisis and they need your"
+    },
+    {
+      "id": 56,
+      "start_time": 177.04,
+      "end_time": 178.04,
+      "duration": 1.0,
+      "text": "help."
+    },
+    {
+      "id": 57,
+      "start_time": 178.04,
+      "end_time": 182.72,
+      "duration": 4.68,
+      "text": "So if you like Wikipedia, if you care about the climate, if you support Khan Academy,"
+    },
+    {
+      "id": 58,
+      "start_time": 182.72,
+      "end_time": 187.24,
+      "duration": 4.52,
+      "text": "or even if you like the freaking vlog brothers, both creative commons, the legal engine"
+    },
+    {
+      "id": 59,
+      "start_time": 187.24,
+      "end_time": 188.92,
+      "duration": 1.68,
+      "text": "they all use to share their work."
+    }
+  ]
+}
